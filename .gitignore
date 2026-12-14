@@ -1,0 +1,56 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+__MACOSX/
+.Spotlight-V100
+.Trashes
+.fseventsd
+.TemporaryItems
+.DocumentRevisions-V100
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows metadata
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+System Volume Information/
+
+# Linux metadata
+*~
+.Trash-*
+.directory
+
+# OpenCore / Hackintosh logs, reports & backups
+opencore-*.txt
+*.log
+nvram.plist
+SysReport/
+*.bak
+*.tmp
+*.orig
+config-backup*.plist
+
+# Archives & disk images
+*.zip
+*.rar
+*.7z
+*.dmg
+*.iso
+*.pkg
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
